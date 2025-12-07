@@ -1,0 +1,57 @@
+[clazy]
+
+# Qt6 specific checks
+check_names=level0,level1,level2,qstring-allocations,qstring-insensitive,qstring-ref,container-inside-loop,heap-allocated-small-trivial-type,inefficient-qlist,qmap-with-pointer-key,qvariant-template-instantiation,raw-environment-function,thread-with-slots,no-rule-of-two-soft,no-const-signal-or-slot,overridden-signal,virtual-signal,incorrect-emit,emit-after-delete,connect-not-normalized,lambda-in-connect,mutable-container-key,detaching-temporary,non-trivial-copy-disabled,auto-unexpected-qstringbuilder,missing-qobject-macro,old-style-connect,qcolor-from-literal,qstring-left,skipped-base-method,virtual-call-ctor,unused-non-trivial-variable,qrequiredresult-candidates,container-anti-pattern,stats
+
+# Qt version for checks that depend on it
+qt6_compat=true
+
+# Enable all level checks
+level0=true
+level1=true
+level2=true
+
+# Specific checks for Qt patterns
+qstring-allocations=true
+qstring-insensitive=true
+qstring-ref=true
+container-inside-loop=true
+heap-allocated-small-trivial-type=true
+inefficient-qlist=true
+qmap-with-pointer-key=true
+qvariant-template-instantiation=true
+raw-environment-function=true
+thread-with-slots=true
+no-rule-of-two-soft=true
+no-const-signal-or-slot=true
+overridden-signal=true
+virtual-signal=true
+incorrect-emit=true
+emit-after-delete=true
+connect-not-normalized=true
+lambda-in-connect=true
+mutable-container-key=true
+detaching-temporary=true
+non-trivial-copy-disabled=true
+auto-unexpected-qstringbuilder=true
+missing-qobject-macro=true
+old-style-connect=true
+qcolor-from-literal=true
+qstring-left=true
+skipped-base-method=true
+virtual-call-ctor=true
+unused-non-trivial-variable=true
+qrequiredresult-candidates=true
+container-anti-pattern=true
+
+# Enable statistics
+stats=true
+
+# Output format
+output_format=text
+
+
+
+
+
+
