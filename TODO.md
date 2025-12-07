@@ -1,0 +1,2 @@
+- [x] create a qml C++ hello world app. it should have only one window that says hello world
+- [x] Provide README.md that explains dependencies
